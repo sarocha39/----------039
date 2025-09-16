@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>เครื่องคิดเลข</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="เครื่องคิดเลข">
+    <div class="display" aria-live="polite">
+      <div class="history" id="history"></div>
+      <input id="display" class="screen" type="text" value="0" inputmode="numeric" aria-label="ผลลัพธ์" readonly />
+    </div>
+
+    <div class="keys" id="keys" aria-label="ปุ่มกด">
+      <button data-action="clear"   class="key fn">CE</button>
+      <button data-action="invert"  class="key fn">±</button>
+      <button data-action="percent" class="key fn">%</button>
+      <button data-op="÷"           class="key op">÷</button>
+
+      <button data-digit="7" class="key">7</button>
+      <button data-digit="8" class="key">8</button>
+      <button data-digit="9" class="key">9</button>
+      <button data-op="×"    class="key op">×</button>
+
+      <button data-digit="4" class="key">4</button>
+      <button data-digit="5" class="key">5</button>
+      <button data-digit="6" class="key">6</button>
+      <button data-op="−"    class="key op">−</button>
+
+      <button data-digit="1" class="key">1</button>
+      <button data-digit="2" class="key">2</button>
+      <button data-digit="3" class="key">3</button>
+      <button data-op="+"    class="key op">+</button>
+
+      <button data-action="delete" class="key fn">⌫</button>
+      <button data-digit="0"       class="key zero">0</button>
+      <button data-action="dot"    class="key">.</button>
+      <button data-action="equals" class="key eq">=</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
